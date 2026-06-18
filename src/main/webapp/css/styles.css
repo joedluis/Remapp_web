@@ -1,0 +1,118 @@
+/* Fondo general estilo Facebook */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1877f2;
+    margin: 0;
+    min-height: 100vh;
+}
+
+.contenedor-pagina {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+}
+
+/* TARJETA PRINCIPAL */
+.tarjeta-formulario {
+    width: 80%;          /* se adapta a la pantalla */
+    max-width: 1000px;   /* no se hace gigante */
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+/* Título dentro de la tarjeta */
+.tarjeta-formulario h2 {
+    text-align: center;
+    color: #1877f2;
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+.tarjeta-formulario input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px; /* espacio entre campos */
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+}
+
+/* Focus input */
+.tarjeta-formulario input:focus {
+    border-color: #1877f2;
+    box-shadow: 0 0 5px rgba(24, 119, 242, 0.3);
+}
+
+/* BOTÓN AZUL */
+.btn-azul {
+    width: 100%;
+    padding: 10px;
+    background-color: #1877f2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-azul:hover {
+    background-color: #145dbf;
+}
+.tabla-productos{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 4px 12px rgba(0,0,0,.1);
+}
+
+.tabla-productos th{
+    background:#1877f2;
+    color:white;
+    padding:15px;
+    text-align:center;
+}
+
+.tabla-productos td{
+    padding:12px;
+    text-align:center;
+    border-bottom:1px solid #eee;
+}
+
+.tabla-productos tr:hover{
+    background:#f5f8ff;
+}
+
+.btn-eliminar{
+    background:#e53935;
+    color:white;
+    padding:8px 15px;
+    border-radius:8px;
+    text-decoration:none;
+}
+
+.btn-eliminar:hover{
+    background:#c62828;
+}
+
+.btn-link {
+    display: block;
+    width: 250px;
+    margin: 15px auto;
+    padding: 12px;
+    background-color: #1877f2;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.btn-link:hover {
+    background-color: #145dbf;
+}
