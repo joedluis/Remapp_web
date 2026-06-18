@@ -16,16 +16,15 @@
         <h2>Lista de Productos</h2>
 
         <%
-            List<Producto> listaTest =
+            List<Producto> lista =
                     (List<Producto>) request.getAttribute("lista");
-
-            if(listaTest != null){
-                out.println("Productos encontrados: "
-                        + listaTest.size());
-            }else{
-                out.println("La lista es nula");
-            }
         %>
+
+        <% if(lista != null){ %>
+        <p><strong>Productos encontrados:</strong> <%= lista.size() %></p>
+        <% } else { %>
+        <p><strong>La lista es nula</strong></p>
+        <% } %>
 
         <table class="tabla-productos">
     <tr>
@@ -37,23 +36,18 @@
         <th>Acciones</th>
     </tr>
 
-    <%
-        List<Producto> lista = (List<Producto>) request.getAttribute("lista");
-
-        if (lista != null) {
-            for (Producto p : lista) {
-    %>
+            <%
+                if (lista != null) {
+                    for (Producto p : lista) {
+            %>
 
     <tr>
         <td><%= p.getIdProducto() %></td>
         <td><%= p.getNombre() %></td>
         <td>
-            <%
-                NumberFormat moneda =
-                        NumberFormat.getCurrencyInstance(
-                                new Locale("es","CO"));
-                out.print(moneda.format(p.getPrecio()));
-            %>
+            <%= NumberFormat.getCurrencyInstance(
+                            Locale.of("es", "CO"))
+                    .format(p.getPrecio()) %>
         </td>
         <td><%= p.getStock() %></td>
         <td><%= p.getIdCategoria() %></td>
